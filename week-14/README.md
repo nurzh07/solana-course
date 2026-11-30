@@ -3,7 +3,7 @@
 ## Project Overview
 
 Liquidity Vault is a decentralized liquidity management
-application built on Solana Devnet.
+application built on Solana Devnet..
 
 Users can deposit tokens, receive vault shares and withdraw
 their assets. Administrators can manage liquidity using
