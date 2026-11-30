@@ -6,7 +6,7 @@ The Liquidity Vault manages concentrated liquidity
 positions in Raydium CLMM through Cross-Program
 Invocations (CPI).
 
-Network: Solana Devnet.
+Network: Solana Devnet...
 
 ## Implemented functionality
 
