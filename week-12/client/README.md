@@ -1,7 +1,7 @@
 # Неделя 11: свои токены и CLMM-пул Raydium (devnet)
 
 Сеть: Solana Devnet. Программа Raydium CLMM (devnet): `DRayAUgENGQBKVaX8owNhgzkEDyoHTGVEGHVJT1E9pfH`.
-Скрипты используют официальную библиотеку `@raydium-io/raydium-sdk-v2` (вызовы `clmm.createPool` и `clmm.openPositionFromBase`, как в `raydium-sdk-V2-demo/src/clmm`).
+Скрипты используют официальную библиотеку `@raydium-io/raydium-sdk-v2` (вызовы `clmm.createPool` и `clmm.openPositionFromBase`, как в `raydium-sdk-V2-demo/src/clmm`)....
 
 ## Адреса
 
